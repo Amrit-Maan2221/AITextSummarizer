@@ -1,0 +1,41 @@
+## [Visual Studio]
+.vs/
+
+## [Build Results]
+[Bb]in/
+[Oo]bj/
+
+## [Logs]
+Logs/
+
+## [User-specific files]
+*.user
+*.userosscache
+*.sln.docstates
+
+## [Packages]
+*.nupkg
+*.snupkg
+[Pp]ackages/
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+## [Testing]
+TestResults/
+
+## [Analysis]
+.sonarqube/
+.sonarcloud/
+
+## [Environment]
+.env
+.env.*
+appsettings.Personal.json
+
+## [OS-specific files]
+.DS_Store
+Thumbs.db
+
+## [Antigravity/Brain]
+.gemini/
